@@ -6,6 +6,10 @@ Underneath, it runs [Crystal Frost](https://github.com/JennaScvl/libCrystalFrost
 
 > **Killer Frost is in testing.** Things will break. When they do, please tell us on [Discord](https://discord.gg/6arHmnaCxR).
 
+**Water prims:** any prim can become real water, with no server changes, while people on other viewers still see an ordinary prim.
+
+[![Water prim demonstration](https://img.youtube.com/vi/D9tl_uAHatg/hqdefault.jpg)](https://www.youtube.com/watch?v=D9tl_uAHatg)
+
 This repository holds the viewer's release downloads. The viewer's source is not published here (see [Open source](#open-source) for the parts that are).
 
 ## Download
@@ -74,7 +78,7 @@ Your settings and cache are kept in `%APPDATA%\CrystalFrost`. Uninstalling Kille
 Killer Frost uses **libCrystalFrost**, which is derived from the Firestorm viewer and licensed under the [GNU Lesser General Public License, version 2.1](https://github.com/JennaScvl/libCrystalFrost/blob/main/LICENSE).
 
 - Source: <https://github.com/JennaScvl/libCrystalFrost>
-- Each Killer Frost release names the libCrystalFrost release it was built with. That release's tagged source is the source for the library files shipped in this download (`libcrystalfrost.dll`, `libcrystalfrost_core.dll` and their data).
+- Each Killer Frost release links the libCrystalFrost commit it was built from. That commit is the source for the library files shipped in the download (`libcrystalfrost.dll`, `libcrystalfrost_core.dll` and their data).
 - You may replace those library files with your own build of libCrystalFrost, as the LGPL allows.
 
 The licences of the other components that ship with Killer Frost are listed in `THIRD-PARTY-NOTICES.txt` in the install folder.
