@@ -8,7 +8,9 @@ Underneath, it runs [Crystal Frost](https://github.com/JennaScvl/libCrystalFrost
 
 **Water prims:** any prim can become real water, with no server changes, while people on other viewers still see an ordinary prim.
 
-[![Water prim demonstration](https://img.youtube.com/vi/D9tl_uAHatg/hqdefault.jpg)](https://www.youtube.com/watch?v=D9tl_uAHatg)
+▶ **[Watch the water prim demonstration on YouTube](https://www.youtube.com/watch?v=D9tl_uAHatg)** (click the picture below to open the video):
+
+[![Water prim demonstration: opens on YouTube](https://img.youtube.com/vi/D9tl_uAHatg/hqdefault.jpg)](https://www.youtube.com/watch?v=D9tl_uAHatg)
 
 This repository holds the viewer's release downloads. The viewer's source is not published here (see [Open source](#open-source) for the parts that are).
 
