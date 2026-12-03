@@ -12,6 +12,17 @@ Underneath, it runs [Crystal Frost](https://github.com/JennaScvl/libCrystalFrost
 
 [![Water prim demonstration: opens on YouTube](https://img.youtube.com/vi/D9tl_uAHatg/hqdefault.jpg)](https://www.youtube.com/watch?v=D9tl_uAHatg)
 
+## Performance
+
+Killer Frost is built to use your whole CPU. Viewers built on Linden Lab's code do their rendering and most of their world logic on a single main thread. Killer Frost splits that work up:
+
+- The network, protocol and world simulation (Crystal Frost) run on their own thread, so a busy region never stalls drawing.
+- Rendering never waits on the network or on loading: each frame draws with the newest data available and carries on.
+- Animation, culling and other per-frame work run across all your cores through Unity's job system.
+- Skinning, particles and culling run on the graphics card.
+
+On the developer's own PC, Killer Frost runs at higher frame rates than Firestorm in the same scene, with ray tracing turned off (ray tracing looks great but costs frame rate). That's one machine, so your mileage may vary with your hardware and the scene.
+
 This repository holds the viewer's release downloads. The viewer's source is not published here (see [Open source](#open-source) for the parts that are).
 
 ## Download
